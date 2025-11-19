@@ -8,8 +8,8 @@ import time # Gecikme eklemek için
 comments_to_post = []
 
 # kaç tane yorum atılacaksa bu for döngüsünü o kadar çalıştır 
-for i in range(1,100,1):
-    comment = f"atılacak mesaj kısmı {i}" # burası atılacak yorum kısmı (sondaki "i" sayaç kalmasında fayda var spamı önler)
+for i in range(1,40,1):
+    comment = f"(atılacak yorum) {i}" # burası atılacak yorum kısmı (sondaki "i" sayaç kalmasında fayda var spamı önler)
     comments_to_post.append(comment)
 
 # Google Chrome'u başlatır (undetected_chromedriver ile)
